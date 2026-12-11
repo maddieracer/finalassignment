@@ -1,0 +1,31 @@
+{
+    "facets": [ 
+        {
+            "field": "subject",
+            "terms": { 
+                "photogravures": 1,
+                "book & magazine posters": 1,
+                "acetate negative": 1,
+                "photograph": 1,
+                "glass negatives": 1
+            }
+        },
+        {
+            "field": "creator",
+            "terms": { 
+                "eugene frank": 1,
+                "unidentified": 1,
+                "theodor horydczak": 1,
+                "adolph weidhaas": 1,
+                "harris & ewing": 1
+            }
+        },
+        {
+            "field": "format",
+            "terms": { 
+                "jpg": 5
+            }
+        }
+        
+    ]
+}

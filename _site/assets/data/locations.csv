@@ -1,0 +1,3 @@
+location,count,link
+"united states",1,"http://localhost:4000/browse.html#united%20states"
+"united states - washington reigon",1,"http://localhost:4000/browse.html#united%20states%20-%20washington%20reigon"

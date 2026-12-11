@@ -1,0 +1,20 @@
+{ 
+    "title": "Demo Collection Builder site",
+    "url": "http://localhost:4000/",
+    "image": "http://localhost:4000/objects/small/sample_005_sm.jpg", 
+    "description": "Collection of select cat pictures from the Library of Congress repository.",
+    "publisher": { 
+        "name": "Center for Digital Inquiry and Learning (CDIL)", 
+        "url": "https://cdil.lib.uidaho.edu/", 
+        "logo": "https://www.lib.uidaho.edu/collectionbuilder/cdil-black.png" 
+    },
+    "date_start": "1936",
+    "date_end": "ca.1920",
+    "objects": {
+        " jpg": "5"
+        
+    },
+    "data": "http://localhost:4000/assets/data/datapackage.json",
+    "last_build_date": "2026-10-16"
+}
+

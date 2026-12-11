@@ -1,0 +1,94 @@
+{
+    "title": {
+        "media": {
+          "url": "http://localhost:4000/objects/small/sample_005_sm.jpg",
+          "alt": "Timmons - Mrs. Bascom N.",
+          "caption": null,
+          "credit": "Demo Collection Builder site"
+        },
+        "text": {
+          "headline": "Demo Collection Builder site Timeline",
+          "text": "Collection of select cat pictures from the Library of Congress repository."
+        }
+    },
+    "events": [
+      {
+        "media": {
+          "url": "http://localhost:4000/objects/small/sample_001_sm.jpg",
+          "alt": "Film negative of cat",
+          "caption": "The Cat",
+          "link": "http://localhost:4000/items/sample_001.html"
+        },
+        "start_date": { 
+          
+          "year": "October 1916"
+        },
+        "text": {
+          "headline": "The Cat",
+          "text": "Film negative of cat"
+        }
+      },{
+        "media": {
+          "url": "http://localhost:4000/objects/small/sample_002_sm.jpg",
+          "alt": "Poster shows a black cat wearing a collar with a 5 cents charm as the cover illustration for The Black Cat for December",
+          "caption": "The Black Cat - December",
+          "link": "http://localhost:4000/items/sample_002.html"
+        },
+        "start_date": { 
+          
+          "year": "between 1890 and 1900"
+        },
+        "text": {
+          "headline": "The Black Cat - December",
+          "text": "Poster shows a black cat wearing a collar with a 5 cents charm as the cover illustration for The Black Cat for December"
+        }
+      },{
+        "media": {
+          "url": "http://localhost:4000/objects/small/sample_003_sm.jpg",
+          "alt": "Acetate negative of cat",
+          "caption": "Kitten with Back Arched",
+          "link": "http://localhost:4000/items/sample_003.html"
+        },
+        "start_date": { 
+          
+          "month": "ca.1950",
+          "day": "",
+          "year": "ca. 1920"
+        },
+        "text": {
+          "headline": "Kitten with Back Arched",
+          "text": "Acetate negative of cat"
+        }
+      },{
+        "media": {
+          "url": "http://localhost:4000/objects/small/sample_004_sm.jpg",
+          "alt": "Photograph shows side view of a cat wearing a winged helmet and breastplate armor in the role of the valkyrie Brünnhilde from the opera Der Ring des Niebelungen",
+          "caption": "Brünnhilde",
+          "link": "http://localhost:4000/items/sample_004.html"
+        },
+        "start_date": { 
+          
+          "year": "1936"
+        },
+        "text": {
+          "headline": "Brünnhilde",
+          "text": "Photograph shows side view of a cat wearing a winged helmet and breastplate armor in the role of the valkyrie Brünnhilde from the opera Der Ring des Niebelungen"
+        }
+      },{
+        "media": {
+          "url": "http://localhost:4000/objects/small/sample_005_sm.jpg",
+          "alt": "Photograph shows a cat named Timmie owned by Bascom N. Timmons journalist and president of the National Press Club; with a canary named Caruso which belonged to President Calvin Coolidge",
+          "caption": "Timmons - Mrs. Bascom N.",
+          "link": "http://localhost:4000/items/sample_005.html"
+        },
+        "start_date": { 
+          
+          "year": "between 1928 and 1936"
+        },
+        "text": {
+          "headline": "Timmons - Mrs. Bascom N.",
+          "text": "Photograph shows a cat named Timmie owned by Bascom N. Timmons journalist and president of the National Press Club; with a canary named Caruso which belonged to President Calvin Coolidge"
+        }
+      }
+    ]
+}

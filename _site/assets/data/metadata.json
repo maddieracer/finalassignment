@@ -1,0 +1,102 @@
+{ "objects": [{ 
+        "title": "The Cat",
+        "creator": "Eugene Frank",
+        "date": "October 1916",
+        "description": "Film negative of cat",
+        "subject": "Photogravures",
+        
+        
+        
+        "source": "https://www.loc.gov/resource/cph.3c00170/",
+        "identifier": "sample_001",
+        "type": "Photomechanical print",
+        "format": " jpg",
+        "language": " English",
+        "rights": "CC-0",
+        
+        "object_thumb": "http://localhost:4000/objects/thumbs/sample_001_th.jpg",
+        "object_location": "http://localhost:4000/objects/sample_001.jpg",
+        "reference_url": "/items/sample_001.html"
+    },
+    { 
+        "title": "The Black Cat - December",
+        "creator": "unidentified",
+        "date": "between 1890 and 1900",
+        "description": "Poster shows a black cat wearing a collar with a 5 cents charm as the cover illustration for The Black Cat for December",
+        "subject": "Book & Magazine Posters",
+        "location": "United States",
+        
+        
+        "source": "https://www.loc.gov/resource/ppmsca.43507/",
+        "identifier": "sample_002",
+        "type": "Print",
+        "format": " jpg",
+        "language": " English",
+        "rights": "CC-0",
+        
+        "object_thumb": "http://localhost:4000/objects/thumbs/sample_002_th.jpg",
+        "object_location": "http://localhost:4000/objects/sample_002.jpg",
+        "reference_url": "/items/sample_002.html"
+    },
+    { 
+        "title": "Kitten with Back Arched",
+        "creator": "Theodor Horydczak",
+        "date": "ca. 1920-ca.1950",
+        "description": "Acetate negative of cat",
+        "subject": "Acetate negative",
+        "location": "United States - Washington Reigon",
+        
+        
+        "source": "https://www.loc.gov/resource/thc.5a36851/",
+        "identifier": "sample_003",
+        "type": "Acetate negative",
+        "format": " jpg",
+        "language": " English",
+        "rights": "CC-0",
+        
+        "object_thumb": "http://localhost:4000/objects/thumbs/sample_003_th.jpg",
+        "object_location": "http://localhost:4000/objects/sample_003.jpg",
+        "reference_url": "/items/sample_003.html"
+    },
+    { 
+        "title": "Brünnhilde",
+        "creator": "Adolph Weidhaas",
+        "date": "1936",
+        "description": "Photograph shows side view of a cat wearing a winged helmet and breastplate armor in the role of the valkyrie Brünnhilde from the opera Der Ring des Niebelungen",
+        "subject": "Photograph",
+        
+        
+        
+        "source": "https://www.loc.gov/resource/ppmsca.51533/",
+        "identifier": "sample_004",
+        "type": "Photograph",
+        "format": " jpg",
+        "language": " English",
+        "rights": "CC-0",
+        
+        "object_thumb": "http://localhost:4000/objects/thumbs/sample_004_th.jpg",
+        "object_location": "http://localhost:4000/objects/sample_004.jpg",
+        "reference_url": "/items/sample_004.html"
+    },
+    { 
+        "title": "Timmons - Mrs. Bascom N.",
+        "creator": "Harris & Ewing",
+        "date": "between 1928 and 1936",
+        "description": "Photograph shows a cat named Timmie owned by Bascom N. Timmons journalist and president of the National Press Club; with a canary named Caruso which belonged to President Calvin Coolidge",
+        "subject": "Glass negatives",
+        
+        
+        
+        "source": "https://www.loc.gov/resource/hec.21589/",
+        "identifier": "sample_005",
+        "type": "Glass negatives",
+        "format": " jpg",
+        "language": " English",
+        "rights": "CC-0",
+        
+        "object_thumb": "http://localhost:4000/objects/thumbs/sample_005_th.jpg",
+        "object_location": "http://localhost:4000/objects/sample_005.jpg",
+        "reference_url": "/items/sample_005.html"
+    }
+    
+] }
